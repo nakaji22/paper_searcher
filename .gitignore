@@ -1,0 +1,65 @@
+############################
+# 共通
+############################
+# OSごとのゴミ
+.DS_Store
+Thumbs.db
+
+# IDE / エディタ
+.idea/
+.vscode/
+*.iml
+
+# 環境変数・秘密情報（あとで .env 使うなら）
+.env
+*.env.local
+.env.*
+
+############################
+# Java / Maven / Spring Boot
+############################
+/backend-java/target/
+/backend-java/.mvn/
+backend-java/mvnw
+backend-java/mvnw.cmd
+
+# ログ・一時ファイル
+/backend-java/logs/
+/backend-java/*.log
+/backend-java/*.tmp
+
+# Eclipse / その他
+.classpath
+.project
+.settings/
+
+############################
+# Python / FastAPI
+############################
+# 仮想環境
+/nlp-python/venv/
+/nlp-python/.venv/
+/nlp-python/env/
+
+# Python バイトコード
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+
+# パッケージ
+/nlp-python/dist/
+/nlp-python/build/
+/nlp-python/*.egg-info
+
+# キャッシュ
+.nox/
+.tox/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+############################
+# その他プロジェクト固有で不要なものがあればここに追加
+############################
+# 例: ローカルのみの一時ディレクトリ
+tmp/
